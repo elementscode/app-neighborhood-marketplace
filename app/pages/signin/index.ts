@@ -12,7 +12,7 @@ export default function route(req: Request, res: Response) {
     select u.name, u.email, n.name as neighborhood
       from users u
       join neighborhoods n on n.id = u.neighborhoodId
-     where u.email like '%@swapmeadow.test'
+     where u.email like '%@example.com'
      order by n.name, u.name
   `.all();
 

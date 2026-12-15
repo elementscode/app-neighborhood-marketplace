@@ -1,14 +1,14 @@
 -- Demo neighbors, listings and conversations.
 
 insert into users (id, email, passwordHash, name, neighborhoodId) values
-  ('9e1463cd-4b72-5460-95cb-a86cae604cd9', 'maya@swapmeadow.test', crypt('meadowlark', genSalt('bf', 10)), 'Maya Patel', (select id from neighborhoods where name = 'Maple Hill')),
-  ('1cb7abe0-3bad-527d-930f-342ea2d24584', 'ben@swapmeadow.test', crypt('meadowlark', genSalt('bf', 10)), 'Ben Okafor', (select id from neighborhoods where name = 'Maple Hill')),
-  ('6aa68628-0940-503c-b69e-3941df638d4b', 'rosa@swapmeadow.test', crypt('meadowlark', genSalt('bf', 10)), 'Rosa Jiménez', (select id from neighborhoods where name = 'Maple Hill')),
-  ('60f0cb0e-c3f3-5c0b-9910-e0c5aa202d0d', 'theo@swapmeadow.test', crypt('meadowlark', genSalt('bf', 10)), 'Theo Lindqvist', (select id from neighborhoods where name = 'Maple Hill')),
-  ('c96186fe-3d95-585e-8af8-361923a3ecc1', 'june@swapmeadow.test', crypt('meadowlark', genSalt('bf', 10)), 'June Park', (select id from neighborhoods where name = 'Maple Hill')),
-  ('a7f5909b-2781-58e2-8f29-36384bf494c2', 'sam@swapmeadow.test', crypt('meadowlark', genSalt('bf', 10)), 'Sam Whitfield', (select id from neighborhoods where name = 'Riverside')),
-  ('456c70bb-6248-51b2-a90c-79d5b7fc9251', 'priya@swapmeadow.test', crypt('meadowlark', genSalt('bf', 10)), 'Priya Nair', (select id from neighborhoods where name = 'Riverside')),
-  ('eb837d66-1d73-5326-97f9-35256c9b4f60', 'leo@swapmeadow.test', crypt('meadowlark', genSalt('bf', 10)), 'Leo Moretti', (select id from neighborhoods where name = 'Riverside'));
+  ('9e1463cd-4b72-5460-95cb-a86cae604cd9', 'maya@example.com', crypt('meadowlark', genSalt('bf', 10)), 'Maya Patel', (select id from neighborhoods where name = 'Maple Hill')),
+  ('1cb7abe0-3bad-527d-930f-342ea2d24584', 'ben@example.com', crypt('meadowlark', genSalt('bf', 10)), 'Ben Okafor', (select id from neighborhoods where name = 'Maple Hill')),
+  ('6aa68628-0940-503c-b69e-3941df638d4b', 'rosa@example.com', crypt('meadowlark', genSalt('bf', 10)), 'Rosa Jiménez', (select id from neighborhoods where name = 'Maple Hill')),
+  ('60f0cb0e-c3f3-5c0b-9910-e0c5aa202d0d', 'theo@example.com', crypt('meadowlark', genSalt('bf', 10)), 'Theo Lindqvist', (select id from neighborhoods where name = 'Maple Hill')),
+  ('c96186fe-3d95-585e-8af8-361923a3ecc1', 'june@example.com', crypt('meadowlark', genSalt('bf', 10)), 'June Park', (select id from neighborhoods where name = 'Maple Hill')),
+  ('a7f5909b-2781-58e2-8f29-36384bf494c2', 'sam@example.com', crypt('meadowlark', genSalt('bf', 10)), 'Sam Whitfield', (select id from neighborhoods where name = 'Riverside')),
+  ('456c70bb-6248-51b2-a90c-79d5b7fc9251', 'priya@example.com', crypt('meadowlark', genSalt('bf', 10)), 'Priya Nair', (select id from neighborhoods where name = 'Riverside')),
+  ('eb837d66-1d73-5326-97f9-35256c9b4f60', 'leo@example.com', crypt('meadowlark', genSalt('bf', 10)), 'Leo Moretti', (select id from neighborhoods where name = 'Riverside'));
 
 insert into listings (id, createdAt, sellerId, sellerName, neighborhoodId, title, price, category, condition, description, status) values
   ('060fc205-f492-5306-99d2-76fe2d5a4ddf', now() - interval '5 hours', '9e1463cd-4b72-5460-95cb-a86cae604cd9', 'Maya Patel', (select id from neighborhoods where name = 'Maple Hill'), 'Leather recliner', 240, 'furniture', 'good', 'Oversized recliner in brown leather. Reclines smoothly with the side lever, very comfortable, a few scuffs on the base. You''ll need a car, it''s heavy.', 'available'),
