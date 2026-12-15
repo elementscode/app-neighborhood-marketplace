@@ -96,7 +96,7 @@ function other(c: Conversation, me: string): string {
 
         <div class="thread-compose">
           <form class="page-shell is-form row" onsubmit={() => onSend(messages, me, myName, draft)}>
-            <Input value={draft.body} placeholder={`Message ${other(conversation, me)}`} required attrs={{ "aria-label": "Message", autocomplete: "off" }} />
+            <Input value={draft.body} placeholder={`Message ${other(conversation, me)}`} required aria-label="Message" autocomplete="off" />
             <Button type="submit" variant="primary">Send</Button>
           </form>
         </div>
