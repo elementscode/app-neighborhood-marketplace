@@ -1,0 +1,22 @@
+{
+  "base": "http://localhost:4150",
+  "out": "/Users/cmather/elements/projects/demos/_shots/neighborhood-marketplace",
+  "debugPort": 9450,
+  "steps": [
+    { "goto": "/signin" },
+    { "type": "input[name=email]", "text": "maya@swapmeadow.test" },
+    { "type": "input[name=password]", "text": "meadowlark" },
+    { "click": "button[type=submit]" },
+    { "wait": 1500 },
+    { "goto": "/", "settle": 2500 },
+    { "shot": "browse" },
+    { "eval": "location.href = document.querySelector('a.listing-card-link').href" },
+    { "wait": 2500 },
+    { "shot": "listing" },
+    { "goto": "/messages", "settle": 2000 },
+    { "shot": "messages" },
+    { "eval": "location.href = document.querySelector('a[href^=\"/messages/\"]').href" },
+    { "wait": 2500 },
+    { "shot": "conversation" }
+  ]
+}

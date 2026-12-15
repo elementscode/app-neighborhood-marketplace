@@ -43,13 +43,13 @@ function onPickDemo(form: SigninForm, demo: DemoLogin) {
   private form: SigninForm = { email: "", password: "", error: "" },
 )>
   <head>
-    <title>Sign in · swapmeadow</title>
+    <title>Sign in · Neighborhood Marketplace</title>
     <meta name="description" content="Buy, sell and give away things with your neighbors.">
   </head>
   <body>
     <div class="auth">
       <section class="auth-story">
-        <a class="site-brand" href="/signin"><Logo /> swapmeadow</a>
+        <a class="site-brand" href="/signin"><Logo /> Neighborhood Marketplace</a>
 
         <div class="auth-pitch stack is-md">
           <h1>Your neighborhood's swap meet.</h1>

@@ -27,13 +27,13 @@ function onSubmit(form: SignupForm, state: { errors: Errors }) {
   private state: { errors: Errors } = { errors: {} },
 )>
   <head>
-    <title>Join · swapmeadow</title>
-    <meta name="description" content="Join your neighborhood on swapmeadow.">
+    <title>Join · Neighborhood Marketplace</title>
+    <meta name="description" content="Join your neighborhood on Neighborhood Marketplace.">
   </head>
   <body>
     <div class="auth">
       <section class="auth-story">
-        <a class="site-brand" href="/signin"><Logo /> swapmeadow</a>
+        <a class="site-brand" href="/signin"><Logo /> Neighborhood Marketplace</a>
 
         <div class="auth-pitch stack is-md">
           <h1>Pass it on, down the street.</h1>

@@ -37,7 +37,7 @@
   },
 
   database: {
-    name: "swapmeadow",
+    name: "neighborhood_marketplace",
     host: env("DB_HOST", "127.0.0.1"),
     port: env("DB_PORT", 5433),
     user: env("DB_USER", "postgres"),
@@ -47,7 +47,7 @@
 
   email: {
     live: env<boolean>("EMAIL_LIVE", false),
-    from: "swapmeadow <hello@swapmeadow.test>",
+    from: "Neighborhood Marketplace <hello@swapmeadow.test>",
     host: env("SMTP_HOST"),
     port: env<number>("SMTP_PORT", 587),
     user: env("SMTP_USER"),

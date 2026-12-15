@@ -32,7 +32,7 @@ function otherName(c: Conversation, me: string): string {
 
 <html lang="en" class="page-messages" (me: string, inbox: Inbox)>
   <head>
-    <title>Messages · swapmeadow</title>
+    <title>Messages · Neighborhood Marketplace</title>
     <meta name="description" content="Your conversations with neighbors.">
   </head>
   <body>

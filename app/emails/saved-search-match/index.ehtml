@@ -18,7 +18,7 @@ export interface MatchedListing {
 <html (name: string, neighborhood: string, searches: string[], listing: MatchedListing)>
   <body class="email saved-search-match">
     <div class="email-wrap">
-      <p class="brand">swapmeadow · {neighborhood}</p>
+      <p class="brand">Neighborhood Marketplace · {neighborhood}</p>
       <h1>New in {neighborhood}: {listing.title}</h1>
       <p>Hi {name}, a new listing matches your saved search <strong>{searches.join(", ")}</strong>.</p>
 
@@ -32,7 +32,7 @@ export interface MatchedListing {
       <p><a class="cta" href={`/listings/${listing.id}`}>See the listing</a></p>
 
       <div class="email-footer">
-        <p>You get this because you saved a search on swapmeadow. <a href="/saved">Manage saved searches</a></p>
+        <p>You get this because you saved a search on Neighborhood Marketplace. <a href="/saved">Manage saved searches</a></p>
       </div>
     </div>
   </body>

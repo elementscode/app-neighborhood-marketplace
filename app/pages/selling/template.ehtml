@@ -46,7 +46,7 @@ function plural(n: number, word: string): string {
 
 <html lang="en" class="page-selling" (listings: LiveView<Listing>, inbox: Inbox)>
   <head>
-    <title>Selling · swapmeadow</title>
+    <title>Selling · Neighborhood Marketplace</title>
     <meta name="description" content="The things you have listed.">
   </head>
   <body>

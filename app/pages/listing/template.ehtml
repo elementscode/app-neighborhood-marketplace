@@ -193,7 +193,7 @@ function inquiries(inbox: Inbox, listingId: string) {
   conversationId: string | null,
 )>
   <head>
-    <title>{listing.at(0)?.title ?? "Listing"} · swapmeadow</title>
+    <title>{listing.at(0)?.title ?? "Listing"} · Neighborhood Marketplace</title>
     <meta name="description" content={listing.at(0)?.description ?? ""}>
   </head>
   <body>

@@ -44,7 +44,7 @@ function onSubmit(form: ListingForm, submit: Submit) {
   private submit: Submit = { errors: {}, saving: false },
 )>
   <head>
-    <title>Post a listing · swapmeadow</title>
+    <title>Post a listing · Neighborhood Marketplace</title>
     <meta name="description" content="Sell or give away something to your neighbors.">
   </head>
   <body>

@@ -98,7 +98,7 @@ function forSaleCount(listings: LiveView<Listing>): number {
   state: BrowseState,
 )>
   <head>
-    <title>{neighborhoodName} · swapmeadow</title>
+    <title>{neighborhoodName} · Neighborhood Marketplace</title>
     <meta name="description" content="Things for sale and free in your neighborhood.">
   </head>
   <body>

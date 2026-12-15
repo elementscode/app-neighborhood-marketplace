@@ -73,8 +73,8 @@ function other(c: Conversation, me: string): string {
   private draft: { body: string } = { body: "" },
 )>
   <head>
-    <title>{other(conversation, me)} · {conversation.listingTitle} · swapmeadow</title>
-    <meta name="description" content="A conversation on swapmeadow.">
+    <title>{other(conversation, me)} · {conversation.listingTitle} · Neighborhood Marketplace</title>
+    <meta name="description" content="A conversation on Neighborhood Marketplace.">
   </head>
   <body>
     <div class="app is-fixed">

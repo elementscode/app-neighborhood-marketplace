@@ -1,0 +1,86 @@
+{
+  "app": "swapmeadow",
+  "slug": "neighborhood-marketplace",
+  "name": "Neighborhood Marketplace",
+  "kind": "neighborhood marketplace",
+  "lede": "An open source neighborhood marketplace for neighbors who sell and give away things nearby, with photo listings, search and categories, saved searches and messages between buyer and seller. You customize the neighborhood marketplace with your AI agent as your neighborhood needs change.",
+  "features": [
+    {
+      "title": "Browse listings",
+      "text": "Each neighborhood has its own listings with photos and prices. A neighbor searches by words, picks a category, sets a price limit or shows only free things."
+    },
+    {
+      "title": "Post a listing",
+      "text": "A neighbor posts a title, price or free, category, condition, description and up to six photos."
+    },
+    {
+      "title": "Listing status",
+      "text": "A seller marks a listing Available, Pending or Sold. Neighbors who have the listing open see the change right away."
+    },
+    {
+      "title": "Messages",
+      "text": "A buyer writes to the seller from a listing. Each conversation shows both sides' messages, and unread conversations carry a badge."
+    },
+    {
+      "title": "Saved listings and searches",
+      "text": "A neighbor saves a listing to come back to it, or saves a search to repeat it later."
+    },
+    {
+      "title": "Match emails",
+      "text": "When a new listing matches a saved search, the neighbor who saved the search gets an email. A neighbor gets one email per listing however many searches match."
+    }
+  ],
+  "shots": [
+    {
+      "key": "browse",
+      "label": "Browse",
+      "text": "A neighborhood's listings as photo cards, with search, category buttons and a price filter."
+    },
+    {
+      "key": "listing",
+      "label": "Listing",
+      "text": "One listing with its photos, price and description. The seller sets Available, Pending or Sold here."
+    },
+    {
+      "key": "messages",
+      "label": "Messages",
+      "text": "A neighbor's conversations as buyer and as seller, with the latest message and an unread dot."
+    },
+    {
+      "key": "conversation",
+      "label": "Conversation",
+      "text": "One conversation between a buyer and a seller about a listing, with a box to write a reply."
+    }
+  ],
+  "requests": [
+    "Add a map of the neighborhood that shows where each listing can be picked up.",
+    "Let a seller lower the price of a listing, and email the neighbors who saved it when the price drops.",
+    "Add a rating that a buyer and a seller can leave for each other after a listing is marked Sold."
+  ],
+  "parts": [
+    {
+      "title": "Sign-in and sessions",
+      "text": "Neighbors sign up with a neighborhood, sign in with a password and only see listings from their own neighborhood."
+    },
+    {
+      "title": "Live tables",
+      "text": "Listings, saved items, conversations and messages update on every open page when a neighbor changes them."
+    },
+    {
+      "title": "File uploads",
+      "text": "A seller attaches up to six photos to a listing."
+    },
+    {
+      "title": "Jobs",
+      "text": "A background job finds the saved searches that match a new listing and sends the emails."
+    },
+    {
+      "title": "Email",
+      "text": "The email that tells a neighbor a new listing matches a saved search."
+    },
+    {
+      "title": "RPC functions",
+      "text": "The browser calls server functions directly, such as the function that creates a listing with its photos."
+    }
+  ]
+}
