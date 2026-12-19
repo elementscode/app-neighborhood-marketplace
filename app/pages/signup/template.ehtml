@@ -52,7 +52,7 @@ function onSubmit(form: SignupForm, state: { errors: Errors }) {
           </Alert>
 
           <Field label="Your name" error={state.errors.name?.[0] ?? ""}>
-            <Input name="name" value={form.name} placeholder="Jess" required attrs={{ autocomplete: "given-name" }} />
+            <Input name="name" value={form.name} placeholder="Jess" required autocomplete="given-name" />
           </Field>
 
           <Field label="Email" error={state.errors.email?.[0] ?? ""}>
@@ -61,7 +61,7 @@ function onSubmit(form: SignupForm, state: { errors: Errors }) {
                    value={form.email}
                    placeholder="you@example.com"
                    required
-                   attrs={{ autocomplete: "email", autocapitalize: "none", spellcheck: "false" }} />
+                   autocomplete="email" autocapitalize="none" spellcheck="false" />
           </Field>
 
           <Field label="Password" description={`At least ${MIN_PASSWORD} characters.`} error={state.errors.password?.[0] ?? ""}>
@@ -69,12 +69,12 @@ function onSubmit(form: SignupForm, state: { errors: Errors }) {
                    name="password"
                    value={form.password}
                    required
-                   attrs={{ autocomplete: "new-password", minlength: MIN_PASSWORD }} />
+                   autocomplete="new-password" minlength={MIN_PASSWORD} />
           </Field>
 
           <FieldSet>
             <FieldLegend variant="label">Neighborhood</FieldLegend>
-            <RadioGroup name="neighborhood" class="hood-options" value={form.neighborhoodId} attrs={{ "aria-label": "Neighborhood" }}>
+            <RadioGroup name="neighborhood" class="hood-options" value={form.neighborhoodId} aria-label="Neighborhood">
               <FieldLabel e:for={n of neighborhoods}>
                 <Field orientation="horizontal" reserveError={false}>
                   <RadioGroupItem value={n.id} />

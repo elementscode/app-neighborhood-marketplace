@@ -3,7 +3,7 @@ import { LiveView } from "@elements/app";
 import { SiteHeader } from "#app/shared/templates/site-header";
 import { Inbox } from "#app/shared/services/conversations";
 import { Listing, Status, formatPrice, timeAgo, setStatus } from "#app/shared/services/listings";
-import { Button } from "@elements/ui/button";
+import { ButtonLink } from "@elements/ui/button";
 import { Empty } from "@elements/ui/empty";
 import { Item, ItemActions, ItemContent, ItemDescription, ItemGroup, ItemMedia, ItemSeparator, ItemTitle } from "@elements/ui/item";
 import { NativeSelect } from "@elements/ui/native-select";
@@ -38,7 +38,7 @@ function plural(n: number, word: string): string {
       <NativeSelect value={listing.status}
                     size="sm"
                     options={STATUS_OPTIONS}
-                    attrs={{ "aria-label": `Status of ${listing.title}` }}
+                    aria-label={`Status of ${listing.title}`}
                     onchange={(e) => setStatus(view, listing, (e.target as HTMLSelectElement).value as Status)} />
     </ItemActions>
   </Item>
@@ -56,7 +56,7 @@ function plural(n: number, word: string): string {
       <main class="app-main page-shell is-form selling stack is-lg">
         <div class="selling-head row">
           <h1>Your listings</h1>
-          <Button variant="primary" href="/sell">Post a listing</Button>
+          <ButtonLink variant="primary" href="/sell">Post a listing</ButtonLink>
         </div>
 
         <ItemGroup e:if={listings.length > 0} class="my-listings" label="Your listings">

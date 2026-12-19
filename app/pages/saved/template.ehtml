@@ -5,7 +5,7 @@ import { ListingCard } from "#app/shared/templates/listing-card";
 import { Inbox } from "#app/shared/services/conversations";
 import { Listing, describeFilter, timeAgo } from "#app/shared/services/listings";
 import { SavedListing, SavedSearch } from "#app/shared/services/saved";
-import { Button } from "@elements/ui/button";
+import { Button, ButtonLink } from "@elements/ui/button";
 import { Empty, EmptyDescription } from "@elements/ui/empty";
 import { Item, ItemActions, ItemContent, ItemDescription, ItemGroup, ItemSeparator, ItemTitle } from "@elements/ui/item";
 
@@ -52,7 +52,7 @@ export function searchUrl(s: SavedSearch): string {
       <ItemDescription>{s.lastNotifiedAt ? `Last match emailed ${timeAgo(s.lastNotifiedAt)}` : "No new matches emailed yet"}</ItemDescription>
     </ItemContent>
     <ItemActions>
-      <Button size="sm" href={searchUrl(s)}>See matches</Button>
+      <ButtonLink size="sm" href={searchUrl(s)}>See matches</ButtonLink>
       <Button variant="ghost" size="sm" onclick={() => searches.delete(s)}>Remove</Button>
     </ItemActions>
   </Item>

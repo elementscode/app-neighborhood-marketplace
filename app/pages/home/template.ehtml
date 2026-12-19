@@ -5,7 +5,7 @@ import { ListingCard } from "#app/shared/templates/listing-card";
 import { Inbox } from "#app/shared/services/conversations";
 import { Listing, Category, SearchFilter, CATEGORIES, matchesFilter, isFilterEmpty } from "#app/shared/services/listings";
 import { SavedListing, SavedSearch } from "#app/shared/services/saved";
-import { Button } from "@elements/ui/button";
+import { Button, ButtonLink } from "@elements/ui/button";
 import { Input } from "@elements/ui/input";
 import { InputGroup, InputGroupAddon } from "@elements/ui/input-group";
 import { Icon } from "@elements/ui/icon";
@@ -111,12 +111,12 @@ function forSaleCount(listings: LiveView<Listing>): number {
             <h1>{neighborhoodName}</h1>
             <p class="browse-count">{forSaleCount(listings)} things for sale or free, from your neighbors</p>
           </div>
-          <Button variant="primary" href="/sell">Post a listing</Button>
+          <ButtonLink variant="primary" href="/sell">Post a listing</ButtonLink>
         </div>
 
         <div class="stack is-md">
           <InputGroup>
-            <Input type="search" value={state.query} placeholder="Search bikes, strollers, tomato plants…" attrs={{ "aria-label": "Search listings" }} />
+            <Input type="search" value={state.query} placeholder="Search bikes, strollers, tomato plants…" aria-label="Search listings" />
             <InputGroupAddon><Icon name="search" size={18} /></InputGroupAddon>
           </InputGroup>
 
@@ -133,7 +133,7 @@ function forSaleCount(listings: LiveView<Listing>): number {
 
           <div class="browse-filters row">
             <div class="browse-price cluster">
-              <NativeSelect value={state.price} size="sm" options={PRICE_OPTIONS} attrs={{ "aria-label": "Price" }} />
+              <NativeSelect value={state.price} size="sm" options={PRICE_OPTIONS} aria-label="Price" />
               <Label><Checkbox checked={state.showSold} /> Show sold</Label>
             </div>
 

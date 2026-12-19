@@ -81,7 +81,7 @@ function onPickDemo(form: SigninForm, demo: DemoLogin) {
                    value={form.email}
                    placeholder="you@example.com"
                    required
-                   attrs={{ autocomplete: "email", autocapitalize: "none", spellcheck: "false" }} />
+                   autocomplete="email" autocapitalize="none" spellcheck="false" />
           </Field>
 
           <Field label="Password">
@@ -89,7 +89,7 @@ function onPickDemo(form: SigninForm, demo: DemoLogin) {
                    name="password"
                    value={form.password}
                    required
-                   attrs={{ autocomplete: "current-password" }} />
+                   autocomplete="current-password" />
           </Field>
 
           <Button type="submit" variant="primary" block>Sign in</Button>

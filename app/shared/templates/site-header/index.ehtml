@@ -2,7 +2,7 @@ import "./style.css";
 import { session, redirect } from "@elements/app";
 import { Inbox, unreadCount } from "#app/shared/services/conversations";
 import { signout } from "#app/shared/services/auth";
-import { Button } from "@elements/ui/button";
+import { Button, ButtonLink } from "@elements/ui/button";
 import { Badge } from "@elements/ui/badge";
 
 function onSignout() {
@@ -35,12 +35,12 @@ function onSignout() {
           Messages
           <Badge e:if={unreadCount(inbox, session.get("userId") ?? "") > 0}
                  class="site-badge"
-                 attrs={{ "aria-label": `${unreadCount(inbox, session.get("userId") ?? "")} unread` }}>
+                 aria-label={`${unreadCount(inbox, session.get("userId") ?? "")} unread`}>
             {unreadCount(inbox, session.get("userId") ?? "")}
           </Badge>
         </a>
         <a href="/selling" class={[active === "selling" && "is-active"]}>Selling</a>
-        <Button variant="primary" size="sm" href="/sell">Post</Button>
+        <ButtonLink variant="primary" size="sm" href="/sell">Post</ButtonLink>
       </nav>
 
       <Button variant="ghost" size="sm" class="site-signout" onclick={() => onSignout()}>Sign out</Button>

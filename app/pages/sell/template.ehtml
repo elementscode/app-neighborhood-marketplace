@@ -4,7 +4,7 @@ import { SiteHeader } from "#app/shared/templates/site-header";
 import { Inbox } from "#app/shared/services/conversations";
 import { ListingForm, CATEGORIES, CONDITIONS, MAX_PHOTOS, createListing } from "#app/shared/services/listings";
 import { Alert } from "@elements/ui/alert";
-import { Button } from "@elements/ui/button";
+import { Button, ButtonLink } from "@elements/ui/button";
 import { Checkbox } from "@elements/ui/checkbox";
 import { Field, FieldSet, FieldLegend } from "@elements/ui/field";
 import { FileUpload } from "@elements/ui/file-upload";
@@ -71,13 +71,13 @@ function onSubmit(form: ListingForm, submit: Submit) {
           </Field>
 
           <Field label="Title" error={submit.errors.title?.[0] ?? ""}>
-            <Input value={form.title} placeholder="Kids' bike, 16 inch" required attrs={{ maxlength: 80 }} />
+            <Input value={form.title} placeholder="Kids' bike, 16 inch" required maxlength={80} />
           </Field>
 
           <Field label="Price" error={submit.errors.price?.[0] ?? ""}>
             <div class="price-row row">
               <InputGroup class="price-input" disabled={form.free}>
-                <Input value={form.price} placeholder="25" attrs={{ inputmode: "numeric" }} />
+                <Input value={form.price} placeholder="25" inputmode="numeric" />
                 <InputGroupAddon><InputGroupText>$</InputGroupText></InputGroupAddon>
               </InputGroup>
               <Label><Checkbox checked={form.free} /> Free, give it away</Label>
@@ -107,7 +107,7 @@ function onSubmit(form: ListingForm, submit: Submit) {
           </Field>
 
           <div class="sell-actions row">
-            <Button variant="ghost" href="/">Cancel</Button>
+            <ButtonLink variant="ghost" href="/">Cancel</ButtonLink>
             <Button type="submit" variant="primary" loading={submit.saving}>Post listing</Button>
           </div>
         </form>
